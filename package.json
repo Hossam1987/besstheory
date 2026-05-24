@@ -1,0 +1,17 @@
+{
+  "name": "bess-market-dashboard-vercel-fixed",
+  "version": "1.0.1",
+  "private": true,
+  "description": "Fixed static Vercel deployment for BESS Market Dashboard with vendor React files in the correct folder.",
+  "scripts": {
+    "build": "node build-static.js",
+    "dev": "node build-static.js && npx serve dist",
+    "preview": "node build-static.js && npx serve dist"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "serve": "^14.2.4"
+  }
+}
